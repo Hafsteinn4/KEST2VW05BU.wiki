@@ -8,4 +8,4 @@
 
 * [1.3.2.2 Lab - Disassemble a Computer](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/Disassemble-a-computer)
 
-* [](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/2.1.3.10-Lab---Install-the-Motherboard-in-a-Computer)
+* [2.1.3.10 Lab Install the Motherboard in a Computer](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/2.1.3.10-Lab---Install-the-Motherboard-in-a-Computer)
