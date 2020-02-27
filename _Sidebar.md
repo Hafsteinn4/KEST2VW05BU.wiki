@@ -18,4 +18,6 @@
 
 * [3.1.2.7-Lab---Install-Third-Party-Software-in-Windows](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/3.1.2.7-Lab---Install-Third-Party-Software-in-Windows)
 
+* [10.2.1.8-Lab---Create-a-Partition-in-Windows](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/10.2.1.8-Lab---Create-a-Partition-in-Windows)
+
 * [11.1.2.10-Lab---Explore-the-Windows-Desktop](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.2.10-Lab---Explore-the-Windows-Desktop)
