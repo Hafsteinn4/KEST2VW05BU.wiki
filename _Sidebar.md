@@ -16,4 +16,6 @@
 
 * [3.1.2.5-Lab---Search-for-BIOS-or-UEFI-Firmware-Updates](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/3.1.2.5-Lab---Search-for-BIOS-or-UEFI-Firmware-Updates)
 
+* [3.1.2.7-Lab---Install-Third-Party-Software-in-Windows](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/3.1.2.7-Lab---Install-Third-Party-Software-in-Windows)
+
 * [11.1.2.10-Lab---Explore-the-Windows-Desktop](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.2.10-Lab---Explore-the-Windows-Desktop)
