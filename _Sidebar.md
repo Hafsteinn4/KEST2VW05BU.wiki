@@ -13,3 +13,5 @@
 **Windows Verkefni**
 
 * [10.3.1.4-Lab---Finalize-the-Windows-Installation](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/10.3.1.4-Lab---Finalize-the-Windows-Installation)
+
+* [11.1.2.10-Lab---Explore-the-Windows-Desktop](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.2.10-Lab---Explore-the-Windows-Desktop)
