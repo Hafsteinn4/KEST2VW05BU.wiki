@@ -11,3 +11,5 @@
 * [2.1.3.10 Lab Install the Motherboard in a Computer](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/2.1.3.10-Lab---Install-the-Motherboard-in-a-Computer)
 
 **Windows Verkefni**
+
+* [10.3.1.4-Lab---Finalize-the-Windows-Installation](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/10.3.1.4-Lab---Finalize-the-Windows-Installation)
