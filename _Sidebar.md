@@ -21,3 +21,5 @@
 * [10.2.1.8-Lab---Create-a-Partition-in-Windows](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/10.2.1.8-Lab---Create-a-Partition-in-Windows)
 
 * [11.1.2.10-Lab---Explore-the-Windows-Desktop](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.2.10-Lab---Explore-the-Windows-Desktop)
+
+* [11.1.3.4-Lab---Work-with-Task-Manager](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.3.4-Lab---Work-with-Task-Manager)
