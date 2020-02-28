@@ -23,3 +23,5 @@
 * [11.1.2.10-Lab---Explore-the-Windows-Desktop](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.2.10-Lab---Explore-the-Windows-Desktop)
 
 * [11.1.3.4-Lab---Work-with-Task-Manager](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.3.4-Lab---Work-with-Task-Manager)
+
+* [11.1.4.11-Lab---Working-with-File-Explorer](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.1.4.11-Lab---Working-with-File-Explorer)
