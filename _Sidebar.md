@@ -29,3 +29,5 @@
 * [11.2.2.3-Lab---User-Accounts](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.2.2.3-Lab---User-Accounts)
 
 * [11.2.5.8-Lab---Manage-Virtual-Memory](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.2.5.8-Lab---Manage-Virtual-Memory)
+
+* [11.2.6.2 Lab - Use Device Manager](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.2.6.2-Lab---Use-Device-Manager)
