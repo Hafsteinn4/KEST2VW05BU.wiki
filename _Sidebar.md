@@ -39,3 +39,6 @@
 * [11.3.2.8 Lab - Manage System Files](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.2.8-Lab---Manage-System-Files)
 
 * [11.4.1.5 Lab - Work in the Windows Command Shell](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.4.1.5-Lab---Work-in-the-Windows-Command-Shell)
+
+* [11.4.2.7 Lab - File System Commands
+](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.4.2.7-Lab---File-System-Commands)
