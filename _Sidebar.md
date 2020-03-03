@@ -31,3 +31,5 @@
 * [11.2.5.8-Lab---Manage-Virtual-Memory](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.2.5.8-Lab---Manage-Virtual-Memory)
 
 * [11.2.6.2 Lab - Use Device Manager](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.2.6.2-Lab---Use-Device-Manager)
+
+* [11.3.1.11 Lab - Monitor and Manage System Resources](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.1.11-Lab---Monitor-and-Manage-System-Resources)
