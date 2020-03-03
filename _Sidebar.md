@@ -45,3 +45,6 @@
 
 * [11.4.3.2 Lab - Disk CLI Commands
 ](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.4.3.2-Lab---Disk-CLI-Commands)
+
+* [11.4.4.2 Lab - Task and System CLI Commands
+](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.4.4.2-Lab---Task-and-System-CLI-Commands)
