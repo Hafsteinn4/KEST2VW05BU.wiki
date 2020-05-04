@@ -34,7 +34,7 @@
 
 * [11.3.1.11 Lab - Monitor and Manage System Resources](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.1.11-Lab---Monitor-and-Manage-System-Resources)
 
-* [11.3.2.7 Lab - System Utilities](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.2.7-Lab---System-Utilities)
+* [11.3.2.7 Lab - System Utilities](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.2.7-Lab-System-Utilities)
 
 * [11.3.2.8 Lab - Manage System Files](https://github.com/Hafsteinn4/KEST2VW05BU/wiki/11.3.2.8-Lab---Manage-System-Files)
 
